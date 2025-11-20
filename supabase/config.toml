@@ -1,26 +1,29 @@
-# Update `project_ref` and URLs after creating the Supabase project.
-[project]
-project_ref = "coolfix-dev"
-api_url = "https://YOUR-PROJECT.supabase.co"
-studio_url = "https://studio.supabase.com/project/YOUR-PROJECT"
+project_id = "dsrwimnekxiltxnwwrak"
 
 [api]
 port = 54321
 schemas = ["public"]
+extra_search_path = ["public"]
+max_rows = 1000
 
 [db]
 port = 54322
 shadow_port = 54320
 major_version = 15
 
-[functions]
-ignore = ["index.ts"]
-use_legacy_bundle = false
+[db.migrations]
+enabled = true
+schema_paths = ["./migrations"]
 
 [auth]
+enabled = true
 site_url = "http://localhost:5173"
-ajwts = []
+additional_redirect_urls = ["http://localhost:5173"]
+enable_refresh_token_rotation = true
+enable_signup = true
+minimum_password_length = 6
+password_requirements = ""
 
 [storage]
-bucket = "proof-uploads"
-region = "us-east-1"
+enabled = true
+file_size_limit = "50MiB"
