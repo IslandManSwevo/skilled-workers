@@ -4,7 +4,7 @@ This folder tracks the production database schema with the Supabase CLI.
 
 ## Prerequisites
 
-1. Install the Supabase CLI (`npm i -g supabase`).
+1. Install the Supabase CLI. On Windows, run `scripts/install-supabase-cli.ps1 -AddToPath` to download the latest release, extract `supabase.exe`, and optionally append the install folder to your user PATH. On other platforms install via `npm i -g supabase` or your preferred package manager. After installation, run `supabase version` to confirm it is on your PATH.
 2. Log in with `supabase login` and create a project (`supabase projects create ...`) or use an existing one.
 3. Update `config.toml` with your real `project_ref`, API URLs, and bucket settings.
 
